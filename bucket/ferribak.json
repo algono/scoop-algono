@@ -13,7 +13,10 @@
             "hash": "c9c86708ae1aceaa16f8f43bcf0d65b0244ae0b0392c744ac854025f16d7aa81"
         }
     },
-    "bin": "ferribak.exe",
+    "bin": [
+        "ferribak.exe",
+        "fbk.exe"
+    ],
     "checkver": {
         "github": "https://github.com/algono/ferribak"
     },
